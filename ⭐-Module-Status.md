@@ -1,0 +1,3 @@
+Live status lives in [`todo.md`](https://github.com/Terrence721/AxonFramework-Full/blob/main/todo.md) and the [GitHub Project board](https://github.com/users/Terrence721/projects/8) — this page won't try to keep up with either, since it would just drift out of sync.
+
+As of this page's last edit: build-logic conventions and the `test-logging` module are done; `test`, `common`, and the remaining twelve reactor modules are still Maven-only. See the **[module dependency graph](https://terrence721.github.io/AxonFramework-Full/diagrams/module-dependency-graph.html)** for how they depend on each other, and why they have to convert in that order.
