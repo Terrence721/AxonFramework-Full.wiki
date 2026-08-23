@@ -19,3 +19,4 @@ This wiki is a set of short pointers, not a duplicate of the real documentation 
 - [Diagram pages](https://terrence721.github.io/AxonFramework-Full/diagrams/migration-pipeline.html) — the primary architecture reference the pages above point to
 - [Portfolio page](https://terrence721.github.io/AxonFramework-Full/portfolio.html)
 - [GitHub Project board](https://github.com/users/Terrence721/projects/8)
+- [Milestones](https://github.com/Terrence721/AxonFramework-Full/milestones) — completed phases
